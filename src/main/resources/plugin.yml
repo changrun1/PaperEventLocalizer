@@ -1,0 +1,18 @@
+name: PaperEventLocalizer
+version: '${version}'
+main: io.github.changrun1.papereventlocalizer.PaperEventLocalizerPlugin
+description: Localizes Paper event messages before forwarding them to EssentialsX Discord.
+author: changrun1
+website: https://github.com/changrun1/PaperEventLocalizer
+api-version: '26.1.2'
+depend: [EssentialsDiscord]
+commands:
+  papereventlocalizer:
+    aliases: [pel]
+    description: Manage PaperEventLocalizer.
+    usage: /pel <status|reload|test>
+    permission: papereventlocalizer.admin
+permissions:
+  papereventlocalizer.admin:
+    description: Allows status, reload, and test commands.
+    default: op

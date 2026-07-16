@@ -1,0 +1,19 @@
+# Minecraft locale downloaded from Mojang's official asset CDN.
+locale: zh_tw
+
+# Cached language files are refreshed only when the Minecraft version changes.
+download-timeout-seconds: 15
+
+messages:
+  death: ':skull: {deathmessage}'
+  advancement: ':medal: {displayname} 完成了進度 **{advancement}**！'
+  kick: ':warning: {displayname} 被踢出伺服器。原因：{reason}'
+
+# Exact aliases are applied only when Paper gives a literal, non-translatable kick reason.
+kick-reason-aliases:
+  'Timed out': '連線逾時'
+  'Flying is not enabled on this server': '伺服器未允許飛行'
+  'Kicked for floating too long!': '懸空時間過長'
+  'You are not white-listed on this server!': '你不在伺服器白名單中'
+  'The server is full!': '伺服器人數已滿'
+  'You logged in from another location': '你的帳號已從其他位置登入'
